@@ -1,0 +1,96 @@
+/* Fondo general */
+body {
+  background: linear-gradient(to bottom right, #e0f7fa, #c8e6c9);
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+/* Contenedor del formulario */
+.formulario {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Etiquetas */
+.formulario label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+/* Campos de texto y select */
+.formulario input[type="text"],
+.formulario input[type="password"],
+.formulario select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #81c784;
+  border-radius: 6px;
+  background-color: #f1f8e9;
+  font-size: 14px;
+}
+
+/* Checkbox */
+.formulario input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+/* Fieldset */
+.formulario fieldset {
+  border: 1px solid #64b5f6;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 20px;
+  background-color: #e3f2fd;
+}
+
+/* Leyenda del fieldset */
+.formulario legend {
+  font-weight: bold;
+  color: #1976d2;
+}
+
+/* Botón de envío (si lo agregas) */
+.formulario input[type="submit"] {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.formulario input[type="submit"]:hover {
+  background-color: #43a047;
+}
+
+/* Letras del titulo */
+
+/* Estilo destacado para el mensaje principal */
+.mensaje-principal {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 28px;
+  font-weight: bold;
+  color: #2e7d32; /* Verde intenso */
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 12px 24px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+  z-index: 1000;
+}

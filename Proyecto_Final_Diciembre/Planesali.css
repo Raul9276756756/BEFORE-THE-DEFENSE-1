@@ -1,0 +1,135 @@
+/* Fondo de Pantalla*/
+html, body {
+  height: 100%; /* Asegura que el fondo cubra toda la pantalla */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-image: url(alimentacion.png.jpg); /* Ruta relativa */
+  background-size: cover;       /* Ajusta la imagen al tamaño de la pantalla */
+  background-position: center;  /* Centra la imagen */
+  background-repeat: no-repeat; /* Evita que se repita */
+}
+
+
+
+ 
+/*letras titulo*/
+
+.letter {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 48px;
+  font-weight: bold;
+  background: linear-gradient(to right, #3e66b8, #5cd68e);
+  background-clip: text;
+  color: transparent;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.subletter {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 28px;
+  font-weight: bold;
+  background: linear-gradient(to right, #3e66b8, #5cd68e);
+  background-clip: text;
+  color: transparent;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Planes disponibles*/
+.plans{
+font-family: 'Times New Roman', Times, serif;
+  font-size: 28px;
+  font-weight: bold;
+  background: black;
+  background-clip: text;
+  color: transparent;
+  text-align: center;
+  margin-top: 10px;
+
+
+}
+/* Opciones planes disponibles*/
+
+/* Fondo general */
+body {
+    background-image: url('alimentacion.png.jpg');
+    background-size: cover;
+    background-position: center;
+    margin: 0;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+/* Contenedor de tarjetas */
+.pricing-table {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+/* Tarjeta base */
+.card {
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    padding: 20px;
+    width: 300px;
+    color: white;
+    text-align: center;
+    backdrop-filter: blur(6px);
+}
+
+/* Azul menos intenso */
+.card.azul-suave {
+    background-color: rgba(0, 123, 255, 0.3);
+}
+
+/* Azul intenso para la opción destacada */
+.card.azul-intenso {
+    background-color: rgba(0, 70, 200, 0.8);
+}
+
+/* Títulos y precios */
+.card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 32px;
+    color: #ffffff;
+    margin: 10px 0;
+}
+
+
+/* Botones*/
+
+/* Botones de planes */
+.boton-plan {
+  background-color: #3e66b8;       /* Azul base */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Efecto hover: verde brillante */
+.boton-plan:hover {
+  background-color: #4CAF50;       /* Verde intenso */
+  transform: scale(1.05);          /* Ligero zoom */
+}

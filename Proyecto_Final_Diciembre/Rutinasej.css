@@ -1,0 +1,167 @@
+/*letras titulo*/
+
+.letter {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 48px;
+  font-weight: bold;
+  background: linear-gradient(to right, #3e66b8, #5cd68e);
+  background-clip: text;
+  color: transparent;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.subletter {
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 28px;
+  font-weight: bold;
+  background: linear-gradient(to right, #3e66b8, #5cd68e);
+  background-clip: text;
+  color: transparent;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Imagen de Fondo */
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;              /* Asegura altura mínima de pantalla */
+}
+
+body {
+  background-image: url('gym.png.jpg'); /* Ruta relativa */
+  background-size: cover;               /* Ajusta la imagen al tamaño */
+  background-position: center;          /* Centra la imagen */
+  background-repeat: no-repeat;         /* No se repite */
+  background-attachment: fixed;         /* Fija la imagen al fondo */
+} 
+ 
+/* ---- */
+
+input[type="submit"] {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/*Menu personalizado*/
+
+/* Contenedor horizontal del formulario */
+.form-horizontal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 30px;
+  background-color: rgba(255, 255, 255, 0.85); /* Blanco translúcido */
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(4px);
+  width: fit-content;
+  margin: 40px auto;
+}
+
+/* Etiquetas ocultas para diseño limpio */
+.form-horizontal label {
+  display: none;
+}
+
+/* Selectores estilizados */
+.form-horizontal select {
+  padding: 10px;
+  border: 1px solid #81c784; /* Verde suave */
+  border-radius: 8px;
+  background-color: #f1f8e9;
+  font-size: 14px;
+  color: #2e7d32;
+  min-width: 180px;
+}
+
+/* Hover en select */
+.form-horizontal select:hover {
+  border-color: #66bb6a;
+  background-color: #e8f5e9;
+}
+
+/* PECHO*/
+
+.texto-blanco-centrado {
+  text-align: center;
+  color: white;
+  font-size: 24px;
+  font-family: 'Times New Roman', Times, serif;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* Menu ejercicios*/
+
+.tarjeta-rutina {
+  display: inline-block;
+  vertical-align: top;
+  margin: 20px;
+  width: 300px;
+  border-collapse: collapse;
+  background-color: rgba(255, 255, 255, 0.85);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(4px);
+}
+
+.tarjeta-rutina td {
+  padding: 10px;
+  text-align: left;
+}
+
+.titulo-rutina {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2e7d32;
+  text-align: center;
+  background-color: #e8f5e9;
+}
+
+.imagen-rutina {
+  text-align: center;
+}
+
+.imagen {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.dato {
+  font-weight: bold;
+  color: #1565c0;
+  width: 40%;
+}
+
+.valor {
+  color: #2e7d32;
+  width: 60%;
+}
+
+.boton-rutina {
+  text-align: center;
+}
+
+.boton-plan {
+  background-color: #3e66b8;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.boton-plan:hover {
+  background-color: #4CAF50;
+}

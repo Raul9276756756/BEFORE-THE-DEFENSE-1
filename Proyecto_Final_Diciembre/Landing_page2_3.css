@@ -1,0 +1,151 @@
+/* Tabla de opciones */
+
+.tarjetas {
+  width: 100%;
+  border-spacing: 20px;
+  text-align: center;
+}
+
+.tarjetas td {
+  background-color: #fff;
+  color: #000;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 1rem;
+  width: 280px;
+  vertical-align: top;
+}
+
+.imagen {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+}
+
+.prince {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin: 0.5rem 0;
+}
+
+.boton-plan {
+  padding: 0.6rem 1.2rem;
+  background-color: #00C853;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.boton-plan a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Fondo de pantalla */
+
+html, body {
+  height: 100%; /* Asegura que el fondo cubra toda la pantalla */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-image: url(fondo_oriental.jpg); /* Ruta relativa */
+  background-size: cover;       /* Ajusta la imagen al tamaño de la pantalla */
+  background-position: center;  /* Centra la imagen */
+  background-repeat: no-repeat; /* Evita que se repita */
+}
+
+/* Tabla de abajo */
+
+.footer {
+  background-color: #fff;
+  color: #000;
+  padding: 2rem;
+  border-spacing: 30px;
+  text-align: left;
+}
+
+.columna {
+  vertical-align: top;
+  width: 25%;
+}
+
+.columna h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.columna ul {
+  list-style: none;
+  padding: 0;
+}
+
+.columna ul li {
+  margin-bottom: 0.5rem;
+}
+
+.columna a {
+  text-decoration: none;
+  color: #007BFF;
+}
+
+form input[type="email"] {
+  width: 90%;
+  padding: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+form button {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: #00C853;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nota {
+  font-size: 0.8rem;
+  color: #555;
+  margin-top: 1rem;
+}
+
+/* Tabla redes sociales */
+
+.tabla-redes {
+  position: fixed;       /* Se mantiene visible aunque hagas scroll */
+  bottom: 10px;          /* Distancia desde el borde inferior */
+  left: 10px;            /* Distancia desde el borde izquierdo */
+  z-index: 1000;         /* Asegura que esté por encima de otros elementos */
+}
+
+/* Ultimas letras */
+
+.legal-left,
+.legal-right {
+  position: fixed;
+  bottom: 0.5rem;
+  background-color: transparent;
+  color: #000;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Centrado horizontal con separación */
+.legal-left {
+  left: 50%;
+  transform: translateX(-110%);
+}
+
+.legal-right {
+  left: 50%;
+  transform: translateX(10%);
+}

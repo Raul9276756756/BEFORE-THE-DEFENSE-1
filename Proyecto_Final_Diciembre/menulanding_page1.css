@@ -1,0 +1,29 @@
+/* Fondo de toda la página */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #d2eed2, #90aec9);
+    font-family: Arial, sans-serif;
+}
+
+/* Tabla horizontal */
+.tabla-menu {
+    margin: 70px auto;
+    border-collapse: separate;
+    border-spacing: 25px;   /* más espacio entre celdas */
+}
+
+/* Celdas estilo caja más largas */
+.box {
+    width: 300px;           /* <<==== AUMENTADO (antes 200px) */
+    height: 170px;          /* un poquito más alta */
+    background: linear-gradient(to right, #3e668b, #6deb5c);
+    border-radius: 20px;
+    text-align: center;
+    vertical-align: middle;
+    padding: 25px;
+    font-size: 20px;        /* texto un poco más grande */
+    font-weight: bold;
+    color: #000;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+}

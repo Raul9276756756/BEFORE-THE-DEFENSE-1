@@ -1,0 +1,60 @@
+html, body {
+  height: 100%; /* Asegura que el fondo cubra toda la pantalla */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-image: url(horario.png.jpg); /* Ruta relativa */
+  background-size: cover;       /* Ajusta la imagen al tamaño de la pantalla */
+  background-position: center;  /* Centra la imagen */
+  background-repeat: no-repeat; /* Evita que se repita */
+}
+
+/* Estilo general para que el fondo se vea completo */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* TABLA HORARIO */
+
+/* Tabla cabecera (días de la semana) */
+.tabla-cabecera {
+  width: 70%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+/* Tabla principal */
+.tabla-cuadrado {
+  width: 70%;
+  max-width: 1000000000px;
+  margin: 0 auto;
+  border-collapse: collapse;
+  display: table;
+
+  height: 200px; /* 🔴 ESTA LÍNEA CONTROLA LA EXTENSIÓN VERTICAL DE LA TABLA */
+  /* Puedes cambiar este valor:
+     - Ejemplo: height: 100vh; → ocupa toda la pantalla
+     - Ejemplo: height: 200px; → más pequeña
+     - Ejemplo: height: auto; → se ajusta al contenido */
+}
+
+/* Celdas transparentes con borde superior negro */
+.tabla-cabecera td,
+.tabla-cuadrado td {
+  background-color: transparent;
+  border-top: 2px solid black;
+  border-left: none;
+  border-right: none;
+  border-bottom: none;
+  padding: 12px;
+  color: white;
+  text-align: center;
+  vertical-align: middle;
+}

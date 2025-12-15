@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+ <meta charset="UTF-8">
+    <title>Formulario HealthSync</title>
+    <link rel="stylesheet" href="Formulario.css">
+    </head>
+    <body>
+<p class="mensaje-principal"> Rellena el Formulario para obtener el plan </p>
+<form class="formulario">
+    <label for="nombre">Nombre Completo</label><br/>
+    <input type="text" id="nombre" name="nombre"
+    value=""/>
+    <br/>
+
+<label for="Correo">Correo electronico</label><br/>
+    <input type="text" id="correo" name="correo"
+    value=""/>
+    <br/>
+
+<label for="contraseña">Contraseña</label><br/>
+    <input type="password" id="contraseña" name="contraseña"
+    value=""/>
+    <br/>
+
+<label for="confirmar">Confirmar Contraseña</label><br/>
+    <input type="password" id="confirmar" name="confirmar"
+    value=""/>
+    <br/>
+
+ <label for="plan_alimentacion">Elige tu Plan</label>
+ <br/>
+ <select id="plan_alimentacion">
+    <option value="">Elige ...</option>
+    <option value="Basico">Basico</option>
+    <option value="Intermedio">Intermedio</option>
+    <option value="Avanzado">Avanzado</option>
+</select>   
+
+<label for="metodo_pago">Metodo de Pago</label>
+ <br/>
+ <select id="metodo_pago">
+    <option value="">Elige ...</option>
+    <option value="Tarjeta_de_Credito">Tarjeta de credito</option>
+    <option value="Paypal">Paypal</option>
+</select>
+
+<fieldset>
+    <legend>Aceptación de Términos y Condiciones</legend>
+    <input type="checkbox" name="Aceptacion"
+    value="Acepto" checked/>Acepto
+    <br/>
+</fieldset>
+
+</form>
+    </body>
+</html>

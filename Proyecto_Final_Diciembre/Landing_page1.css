@@ -1,0 +1,97 @@
+html, body {
+  height: 100%; /* Asegura que el fondo cubra toda la pantalla */
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-image: url(fondo_oriental.jpg); /* Ruta relativa */
+  background-size: cover;       /* Ajusta la imagen al tamaño de la pantalla */
+  background-position: center;  /* Centra la imagen */
+  background-repeat: no-repeat; /* Evita que se repita */
+}
+
+
+input[type="submit"] {
+  background-color: green;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+img {
+  float: left;
+  margin: 10px;
+}
+
+/* Contenedor del botón y "Invitado" */
+form.acciones {
+  float: right;
+  display: flex;              /* Alinea horizontalmente */
+  align-items: center;        /* Centra verticalmente */
+  gap: 10px;                  /* Espacio entre texto y botón */
+  margin: 10px 20px;
+}
+
+/* Estilo del texto "Invitado" */
+.invitado {
+  color: #003366;             /* Azul oscuro */
+  font-weight: bold;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* Estilo del botón */
+input[type="submit"] {
+  background-color: #3e66b8;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #5cd68e;
+}
+
+.tabla-redes {
+  position: fixed;       /* Se mantiene visible aunque hagas scroll */
+  bottom: 10px;          /* Distancia desde el borde inferior */
+  left: 10px;            /* Distancia desde el borde izquierdo */
+  z-index: 1000;         /* Asegura que esté por encima de otros elementos */
+}
+
+/* Tabla Menu*/
+
+/* Celdas estilo caja más largas */
+
+.menu-horizontal {
+  width: 100%;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.menu-horizontal td {
+  padding: 10px;
+}
+
+.box {
+  width: 180px;
+  height: 15px;
+  background: linear-gradient(to right, #3e66b8, #5cd68e); /* Azul a verde */
+  border-radius: 20px;
+  text-align: center;
+  vertical-align: middle;
+  padding: 15px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #000;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.18);
+}
